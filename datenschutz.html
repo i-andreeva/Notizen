@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung – Notizen</title>
+<style>
+  :root { color-scheme: light dark; --fg: #1c2330; --bg: #f7f8fa; --muted: #5a6576; --accent: #2545c4; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e6eaf1; --bg: #1b1f27; --muted: #98a2b3; --accent: #8da4ff; } }
+  body { margin: 0 auto; max-width: 40rem; padding: 48px 20px; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, sans-serif; }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 1rem; } h2 { font-size: 1.15rem; margin: 2rem 0 0.5rem; }
+  a { color: var(--accent); } li { margin-block: 0.3rem; } footer { margin-top: 3rem; color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body>
+<h1>Datenschutzerklärung</h1>
+<p>Stand: 3. Dezember 2026. Diese Erklärung gilt für die private App „Notizen“ und diese Website.</p>
+
+<h2>Welche Google-Daten die App verwendet</h2>
+<p>Nach der Anmeldung bei Google und mit ausdrücklicher Zustimmung greift die App auf diese Daten zu:</p>
+<ul>
+  <li><strong>Liste der Kalender</strong> (lesen), um die in Google eingeblendeten Kalender zu erkennen</li>
+  <li><strong>Termine</strong> (lesen), um Titel, Zeit, Ort und Kalenderfarbe anzuzeigen</li>
+  <li><strong>Selbst angelegter Kalender „Studium-Planung“</strong> (lesen und schreiben), um dort Abgaben und Arbeitsblöcke einzutragen, zu ändern und zu löschen</li>
+</ul>
+
+<h2>Wo die Daten liegen</h2>
+<p>Die App läuft auf einem eigenen Rechner der Person, die sie betreibt. Termine und Zugangsdaten für Google werden nur dort verarbeitet, die Termine außerdem auf den eigenen Geräten gespeichert, damit sie ohne Internet sichtbar sind. Notizen zu einem Termin übernehmen dessen Titel und Datum und sind auch in den verschlüsselten Sicherungen der App enthalten.</p>
+
+<h2>Weitergabe und Nutzung</h2>
+<p>Die Daten werden nicht verkauft, nicht an Dritte weitergegeben und nicht für Werbung, Auswertungen oder das Training von KI-Modellen verwendet. An Google übermittelt die App nur Titel und Zeiten der Abgaben und Arbeitsblöcke, keine Notizinhalte.</p>
+<p>Die Verwendung von Informationen, die die App über Google-APIs erhält, entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> einschließlich der Anforderungen zur eingeschränkten Nutzung („Limited Use“).</p>
+
+<h2>Zugriff beenden und Daten löschen</h2>
+<p>Mit „Trennen“ löscht die App ihren Zugang zu Google und die gespeicherten Termine. Andere Geräte entfernen die Termine beim nächsten Abgleich. Bereits angelegte Notizen und der Kalender „Studium-Planung“ bleiben bestehen und können von Hand gelöscht werden. Der Zugriff lässt sich außerdem jederzeit im <a href="https://myaccount.google.com/connections">Google-Konto</a> widerrufen.</p>
+
+<h2>Diese Website</h2>
+<p>Die Website verwendet keine Cookies und keine Analysedienste. Sie liegt bei GitHub Pages. GitHub kann beim Aufruf technische Daten wie die IP-Adresse verarbeiten, siehe <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+
+<h2>Kontakt</h2>
+<p>Fragen bitte über „Issues“ im <a id="repo" href="https://github.com/">GitHub-Repository dieser Website</a>.</p>
+
+<footer><a href="index.html">Zur Startseite</a></footer>
+<script>
+  // Auf GitHub Pages steht der Kontoname vorn in der Adresse
+  const name = location.hostname.match(/^(.+)\.github\.io$/)?.[1];
+  if (name) document.getElementById('repo').href = `https://github.com/${name}/${location.pathname.split('/')[1]}/issues`;
+</script>
+</body>
+</html>
